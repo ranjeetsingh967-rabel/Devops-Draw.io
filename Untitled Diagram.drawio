@@ -942,6 +942,48 @@
         <mxCell id="vhUMKruycLi98iRsYtB4-10" parent="vhUMKruycLi98iRsYtB4-8" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Virtual machine" vertex="1">
           <mxGeometry height="30" width="82" x="63" y="130.8" as="geometry" />
         </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="480" width="980" x="-290" y="5420" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="420" width="900" x="-255" y="5451" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-5" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/Key.svg;points=[[0.5,0,0],[0.5,1,0],[0.228,0.5,0],[0.772,0.5,0],[0.971,0.245,0],[0.669,0.897,0],[0.331,0.897,0],[0.029,0.245,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="31" x="-281" y="5401" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-4" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/ResourceGroup.svg;points=[[0.499,0,0],[0.5,1,0],[0.003,0.502,0],[0.998,0.5,0],[0.967,0.11,0],[0.967,0.89,0],[0.033,0.89,0],[0.03,0.113,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="50" x="-230" y="5430" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-6" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#00A4A6;fillColor=#E6F6F7;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=0;" value="ran_nextop_vnet&lt;div&gt;&lt;span style=&quot;color: rgb(50, 49, 48); font-family: &amp;quot;Segoe UI&amp;quot;, &amp;quot;Segoe UI Web (West European)&amp;quot;, &amp;quot;Segoe UI&amp;quot;, -apple-system, BlinkMacSystemFont, Roboto, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 13px; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;10.0.0.0/16&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="370" width="825" x="-205" y="5480" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-7" parent="Z8kIEo1Fd_P2pcmhoeuF-6" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Frontend_subnet&lt;div&gt;&lt;span style=&quot;color: rgb(50, 49, 48); font-family: &amp;quot;Segoe UI&amp;quot;, &amp;quot;Segoe UI Web (West European)&amp;quot;, &amp;quot;Segoe UI&amp;quot;, -apple-system, BlinkMacSystemFont, Roboto, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 13px; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;10.0.0.0/24&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="280" width="224" x="35" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-13" parent="Z8kIEo1Fd_P2pcmhoeuF-7" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Virtual_Machine.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.985,0.006,0],[0.75,1,0],[0.25,1,0],[0.015,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="64" width="69" x="51" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-11" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Backend_subnet&lt;div&gt;&lt;span style=&quot;color: rgb(50, 49, 48); font-family: &amp;quot;Segoe UI&amp;quot;, &amp;quot;Segoe UI Web (West European)&amp;quot;, &amp;quot;Segoe UI&amp;quot;, -apple-system, BlinkMacSystemFont, Roboto, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 13px; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;10.0.1.0/24&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="280" width="224" x="83" y="5540" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-15" parent="Z8kIEo1Fd_P2pcmhoeuF-11" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Virtual_Machine.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.985,0.006,0],[0.75,1,0],[0.25,1,0],[0.015,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="64" width="69" x="57" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-12" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#7AA116;fillColor=#F2F6E8;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Database_subnet&lt;div&gt;&lt;span style=&quot;color: rgb(50, 49, 48); font-family: &amp;quot;Segoe UI&amp;quot;, &amp;quot;Segoe UI Web (West European)&amp;quot;, &amp;quot;Segoe UI&amp;quot;, -apple-system, BlinkMacSystemFont, Roboto, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 13px; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;10.0.2.0/24&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="280" width="224" x="340" y="5540" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-14" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Virtual_Machine.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.985,0.006,0],[0.75,1,0],[0.25,1,0],[0.015,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="64" width="69" x="400" y="5640" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Frontend_nextop_vm&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="119" x="-140" y="5697" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Backend_nextop_vm&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="119" x="121" y="5704" as="geometry" />
+        </mxCell>
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Database_nextop_vm&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="119" x="392.5" y="5704" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
