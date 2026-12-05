@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" pages="4">
   <diagram name="Page-1" id="Qzb4GLcgqQSQ0c5QEtcq">
-    <mxGraphModel dx="1882" dy="556" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2190" dy="556" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -942,10 +942,10 @@
         <mxCell id="vhUMKruycLi98iRsYtB4-10" parent="vhUMKruycLi98iRsYtB4-8" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Virtual machine" vertex="1">
           <mxGeometry height="30" width="82" x="63" y="130.8" as="geometry" />
         </mxCell>
-        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
           <mxGeometry height="480" width="980" x="-290" y="5420" as="geometry" />
         </mxCell>
-        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
+        <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
           <mxGeometry height="420" width="900" x="-255" y="5451" as="geometry" />
         </mxCell>
         <mxCell id="Z8kIEo1Fd_P2pcmhoeuF-5" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/Key.svg;points=[[0.5,0,0],[0.5,1,0],[0.228,0.5,0],[0.772,0.5,0],[0.971,0.245,0],[0.669,0.897,0],[0.331,0.897,0],[0.029,0.245,0]];labelPerimeter=1;" value="" vertex="1">
