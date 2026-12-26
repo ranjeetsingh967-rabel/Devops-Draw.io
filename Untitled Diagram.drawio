@@ -1249,6 +1249,66 @@
         <mxCell id="r6E2DDHikc8O5WzlFXy8-17" parent="1" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.tick;labelPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
           <mxGeometry height="30" width="30" x="545" y="2680" as="geometry" />
         </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-3" edge="1" parent="1" source="2kMdWb6_C1EGjBiac2mT-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="2kMdWb6_C1EGjBiac2mT-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ranjan&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="2850" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-9" edge="1" parent="1" source="2kMdWb6_C1EGjBiac2mT-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="2kMdWb6_C1EGjBiac2mT-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-12" edge="1" parent="1" source="2kMdWb6_C1EGjBiac2mT-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="330" y="2990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-2" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Ranjan" vertex="1">
+          <mxGeometry height="60" width="120" x="475" y="2850" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Remote pr is naam ka repo create kiya h" vertex="1">
+          <mxGeometry height="30" width="130" x="170" y="2820" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ab ye repo local pr a gya h" vertex="1">
+          <mxGeometry height="30" width="100" x="485" y="2820" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-7" edge="1" parent="1" source="2kMdWb6_C1EGjBiac2mT-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="2kMdWb6_C1EGjBiac2mT-5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="2880" as="sourcePoint" />
+            <mxPoint x="475" y="2880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Git clone" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="2865" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-11" edge="1" parent="1" source="2kMdWb6_C1EGjBiac2mT-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="2kMdWb6_C1EGjBiac2mT-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-8" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Resouce_Group ka Folder create kiya" vertex="1">
+          <mxGeometry height="40" width="120" x="475" y="2960" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-10" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="Main.tf&lt;br&gt;Provider.tf" vertex="1">
+          <mxGeometry height="60" width="120" x="660" y="2950" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ranjan&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="255" y="2990" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-15" edge="1" parent="1" source="2kMdWb6_C1EGjBiac2mT-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="2kMdWb6_C1EGjBiac2mT-14" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="475" y="2930" />
+            </Array>
+            <mxPoint x="475" y="2910" as="sourcePoint" />
+            <mxPoint x="330" y="2990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="git add, git commit, git push" vertex="1">
+          <mxGeometry height="30" width="60" x="330" y="2920" as="geometry" />
+        </mxCell>
+        <mxCell id="2kMdWb6_C1EGjBiac2mT-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Remote pr again repo update hua" vertex="1">
+          <mxGeometry height="30" width="100" x="220" y="2960" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
